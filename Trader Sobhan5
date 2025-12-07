@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trader Sobhan - Trading Community</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0a0f24;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    .container {
+      max-width: 500px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+    .card {
+      background: #11182f;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.4);
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #4fc3ff;
+    }
+    p {
+      font-size: 16px;
+      opacity: 0.9;
+      line-height: 1.6;
+    }
+    .btn {
+      display: block;
+      margin: 20px auto 0;
+      padding: 14px 20px;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+      color: #fff;
+      background: #1d9bf0;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #0d8ae0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>🔥 Trader Sobhan — Premium Trading Community</h1>
+      <p>
+        Daily signals, analysis, market breakdown, risk‑free strategies—সব এক জায়গায়।
+        আমাদের Telegram কমিউনিটিতে প্রতিদিন পাওয়া যায় real‑time updates.
+      </p>
+      <p>Scalping • Crypto • Forex • Index • Smart Money Concepts</p>
+      <a class="btn" href="https://t.me/+aV1PvM6PQc8wZWJl" target="_blank" rel="noopener noreferrer">Join Trader Sobhan</a>
+    </div>
+
+    <div class="card">
+      <h1>📊 Why Join?</h1>
+      <p>
+        ✔ Accurate Chart Analysis<br>
+        ✔ Low‑Risk Trading Setups<br>
+        ✔ Beginner Friendly Guides<br>
+        ✔ 24/7 Community Support<br>
+      </p>
+    </div>
+  </div>
+</body>
+</html>
